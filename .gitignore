@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nabila - Education World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg,#081b33,#164e78,#536e9b);
+    color: white;
+}
+
+header {
+    padding: 25px;
+    text-align: center;
+    background: #091b35;
+}
+
+header h1 {
+    color: #ffd166;
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background: #163b60;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1600")
+    center/cover;
+}
+
+.hero h2 {
+    color: #ffd166;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.student, .about {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+h2.section-title {
+    text-align: center;
+    color: #ffd166;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.student h2, .about h2 {
+    color: #ffd166;
+    margin-bottom: 20px;
+}
+
+.student p {
+    padding: 9px;
+    font-size: 17px;
+}
+
+.education {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    color: #102b50;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 17px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #ffd166;
+}
+
+tr:hover {
+    background: #e7f1ff;
+}
+
+.about p {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+footer {
+    background: #071b36;
+    padding: 30px;
+    text-align: center;
+    line-height: 2;
+    color: #ffd166;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    th, td {
+        padding: 9px 4px;
+        font-size: 12px;
+    }
+
+    .student, .about {
+        margin: 20px 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EDUCATION WORLD</h1>
+    <p>LEARN TODAY, LEAD TOMORROW</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#student">Student</a>
+    <a href="#education">Education</a>
+    <a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to Education World</h2>
+    <p>
+        Education is the key to success.
+        It gives us knowledge, wisdom and
+        the power to build a better future.
+    </p>
+</section>
+
+<section class="student" id="student">
+    <h2>Student Information</h2>
+    <p><b>Name:</b> Nabila</p>
+    <p><b>College:</b> Rajshahi Cantonment Public School & College</p>
+    <p><b>Class:</b> XI</p>
+    <p><b>Section:</b> Shimul</p>
+    <p><b>Roll:</b> 429</p>
+</section>
+
+<section class="education" id="education">
+    <h2 class="section-title">Education System</h2>
+
+    <table>
+        <tr>
+            <th>Education Level</th>
+            <th>Class</th>
+            <th>Importance</th>
+        </tr>
+
+        <tr>
+            <td>Primary</td>
+            <td>1 - 5</td>
+            <td>Basic Knowledge</td>
+        </tr>
+
+        <tr>
+            <td>Secondary</td>
+            <td>6 - 10</td>
+            <td>Strong Foundation</td>
+        </tr>
+
+        <tr>
+            <td>Higher Secondary</td>
+            <td>11 - 12</td>
+            <td>Advanced Learning</td>
+        </tr>
+
+        <tr>
+            <td>University</td>
+            <td>Higher Studies</td>
+            <td>Professional Education</td>
+        </tr>
+    </table>
+</section>
+
+<section class="about" id="about">
+    <h2>Importance of Education</h2>
+    <p>
+        Education plays an important role in our life.
+        It helps us develop knowledge, creativity and
+        confidence. An educated person can contribute
+        to society and make the world better.
+        Education is the foundation of a successful
+        and peaceful life.
+    </p>
+</section>
+
+<footer>
+    <h3>Created By Nabila</h3>
+    <p>Class XI | Section Shimul | Roll 429</p>
+    <p>Rajshahi Cantonment Public School & College</p>
+    <p>© 2026 Education World</p>
+</footer>
+
+</body>
+</html>
